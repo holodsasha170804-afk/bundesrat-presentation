@@ -1,0 +1,27 @@
+{
+	"name": "reveal-presentation",
+	"version": "1.0.0",
+	"private": true,
+	"description": "A presentation built with reveal.js",
+	"type": "module",
+	"scripts": {
+		"dev": "vite --open",
+		"build": "vite build",
+		"preview": "vite preview --open",
+		"format": "prettier --write .",
+		"format:check": "prettier --check ."
+	},
+	"engines": {
+		"node": ">=22.12.0"
+	},
+	"packageManager": "npm@11.9.0",
+	"dependencies": {
+		"@tabler/icons": "^3.51.0",
+		"lucide": "^1.71.0",
+		"reveal.js": "^6.0.2"
+	},
+	"devDependencies": {
+		"prettier": "^3.6.2",
+		"vite": "^8.0.16"
+	}
+}

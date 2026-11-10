@@ -1,0 +1,36 @@
+:root {
+	/* Brand */
+	--color-primary: #0c2340;
+	--color-primary-light: #142f52;
+	--color-primary-muted: #365477;
+
+	/* Accents */
+	--color-accent: #c51f2b;
+	--color-accent-dark: #a51824;
+	--color-blue: #3976ad;
+	--color-blue-light: #8cb5dc;
+
+	/* Backgrounds */
+	--color-background: #ffffff;
+	--color-surface: #f1f4f8;
+	--color-surface-alt: #e8edf3;
+
+	/* Typography */
+	--color-text: #101c30;
+	--color-text-secondary: #526176;
+	--color-text-inverse: #ffffff;
+
+	/* Borders */
+	--color-border: #d7e0e9;
+
+	/* Semantic colors */
+	--color-success: #29965a;
+	--color-success-bg: #e5f4ea;
+	--color-danger: #c51f2b;
+	--color-danger-bg: #f9e5e7;
+
+	/* Gradients */
+	--gradient-primary: linear-gradient(135deg, #0c2340 0%, #142f52 100%);
+
+	--gradient-surface: linear-gradient(135deg, #ffffff 0%, #f1f4f8 100%);
+}
