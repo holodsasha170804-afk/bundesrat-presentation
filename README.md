@@ -1,54 +1,64 @@
-# Презентация на reveal.js
+# Der Bundesrat
 
-Компактный проект для разработки HTML-презентации с live reload, заметками
-докладчика, подсветкой кода и экспортом в PDF.
+**How Germany’s 16 federal states shape federal law**
 
-## Быстрый старт
+A German-language slide deck on the Bundesrat’s history, how it works, and how its votes are
+distributed. The presentation includes an interactive map and runs in the browser.
 
-Требуется Node.js 22.12 или новее.
+**[View the presentation →](https://bundesrat.holodsasha170804.workers.dev/)**
+
+By Oleksandr Kholod and Zakhar Zakharchuk · Built with reveal.js and Vite
+
+[![Title slide of the Der Bundesrat presentation](screenshots/bundesrat-cover.png)](https://bundesrat.holodsasha170804.workers.dev/)
+
+## Free to use
+
+The presentation is free to use. The original project code is available under the
+[MIT License](LICENSE), and the original slide content is available under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+When sharing or adapting the slide content, credit Oleksandr Kholod and Zakhar Zakharchuk, link to
+CC BY 4.0, and indicate any changes.
+
+Third-party photographs, logos, the map, and icons are subject to their own terms. The Adobe Stock
+photograph is marked for editorial use only. [Full license and notices](LICENSE)
+
+## Run locally
+
+Requires Node.js 22.12 or later.
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-Vite откроет презентацию в браузере. При изменении файлов страница обновляется
-автоматически.
+Vite opens the presentation in your browser and refreshes it as you edit the files.
 
-## Структура
+| Command | Purpose |
+| --- | --- |
+| `npm run build` | Build the static site into `dist/`. |
+| `npm run preview` | Preview the production build after building it. |
+| `npm run format` | Format project files with Prettier. |
+| `npm run format:check` | Check formatting. |
 
-- `index.html` — содержимое и порядок слайдов;
-- `src/main.js` — настройки reveal.js и подключённые плагины;
-- `src/styles.css` — оформление презентации;
-- `public/assets` — изображения, видео, шрифты и другие локальные материалы.
+## Navigate the slides
 
-## Команды
+Use the arrow keys or the on-screen arrows to move between slides. Press `Esc` or use the overview
+button to see all slides. Press `F` for full screen. On the map, hover over a state, select it, or
+focus it with `Tab` to see its vote count.
 
-```bash
-npm run dev           # режим разработки
-npm run build         # production-сборка в dist
-npm run preview       # просмотр production-сборки
-npm run format        # форматирование файлов
-npm run format:check  # проверка форматирования
-```
+## Export to PDF
 
-## Управление
+Open the presentation in Chrome or Chromium with `?print-pdf` appended to the URL. In the print
+dialog, choose **Save as PDF**, select landscape orientation, set margins to none, and enable
+background graphics.
 
-- стрелки или пробел — следующий/предыдущий слайд;
-- `Esc` — обзор всех слайдов;
-- `F` — полноэкранный режим;
-- `S` — отдельное окно с заметками докладчика;
-- `B` — временно затемнить экран.
+[Open the demo in print mode](https://bundesrat.holodsasha170804.workers.dev/?print-pdf) ·
+[reveal.js PDF export guide](https://revealjs.com/pdf-export/)
 
-Заметки размещаются внутри слайда в элементе `<aside class="notes">` и не
-видны аудитории.
+## Project structure
 
-## Экспорт в PDF
-
-1. Запустите `npm run dev` или `npm run preview`.
-2. Добавьте `?print-pdf` к адресу, например
-   `http://localhost:5173/?print-pdf`.
-3. Откройте печать браузера, выберите сохранение в PDF, альбомную ориентацию и
-   отключите поля.
-
-Подробнее: [документация reveal.js](https://revealjs.com/).
+- [index.html](index.html) contains the slide content and order.
+- [src/main.js](src/main.js) configures reveal.js and handles the interactive map.
+- [src/styles.css](src/styles.css) and [src/colors.css](src/colors.css) define the layout and colors.
+- [public/assets/](public/assets/) contains images and SVGs.
